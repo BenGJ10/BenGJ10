@@ -1,130 +1,91 @@
-<h1 align="center">Hi, I'm Ben Gregory John <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px"></h1>
-
-<div align="center">
-  <img 
-    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=21&duration=2800&pause=1000&color=36BCF7&center=true&vCenter=true&width=760&lines=Backend+Systems+Engineering;Distributed+Services+%26+APIs;Cloud+Infrastructure+%26+Operations;System+Architecture+Design" 
-    alt="Typing SVG"
-  />
-</div>
 <p align="center">
-━━━━━━━━━━━━━━━━━━━━
-</p>
-
-<h3 align="center">
-I'm a Backend Systems Engineer
-<img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="20px" />
-</h3>
-
-<p align="center">
-I focus on designing systems that move from experimentation to production,<br/>
-bridging software engineering, cloud operations, and industry level production practices.
+  <img src="assets/header.svg" width="840" alt="Ben Gregory John, Backend Systems Engineer: AWS, Java, Spring Boot, Kubernetes, Red Hat, Linux" />
 </p>
 
 <p align="center">
-━━━━━━━━━━━━━━━━━━━━
+I'm a <b>Backend Systems Engineer</b> designing systems that move from experimentation to production,
+bridging software engineering, cloud operations and industry-level production practices.
 </p>
 
+<p align="center"><img src="assets/divider.svg" alt="" /></p>
 
-<h3 align="center">My Certifications </h3>
-
-<div align="center">
-
-
-[![My Credly badges](assets/credly-badges.svg)](https://www.credly.com/users/ben-gj)
-
-
-</div>
-
+<h3 align="center">Certifications</h3>
 
 <p align="center">
-━━━━━━━━━━━━━━━━━━━━
+  <a href="https://www.credly.com/users/ben-gj"><img src="assets/credly-badges.svg" alt="My Credly badges" /></a>
 </p>
 
-<h3 align="center">My Technical Stack</h3>
+<p align="center"><img src="assets/divider.svg" alt="" /></p>
 
-<h4 align="center">Core Expertise</h4>
+<h3 align="center">Featured Projects</h3>
+
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,cpp,golang,scala" height="48" />
+  <a href="https://github.com/BenGJ10/TraceLink"><img src="assets/project-tracelink.svg" width="410" alt="TraceLink: URL shortening and analytics platform on AWS EKS" /></a>
+  <a href="https://github.com/BenGJ10/Hirers"><img src="assets/project-hirers.svg" width="410" alt="Hirers: job portal backend with JWT, OAuth2 and role-based access" /></a>
+  <a href="https://github.com/BenGJ10/Incrypt"><img src="assets/project-incrypt.svg" width="410" alt="Incrypt: secure notes platform with JWT auth and audit logs" /></a>
+  <!-- When Agora is public, wrap this image in <a href="https://github.com/BenGJ10/Agora">...</a> -->
+  <img src="assets/project-agora.svg" width="410" alt="Agora: event ticketing platform, in development" />
 </p>
 
+<p align="center"><img src="assets/divider.svg" alt="" /></p>
 
-<h4 align="center">Cloud & Backend Systems</h4>
+<h3 align="center">Technical Stack</h3>
+
+<table align="center">
+  <tr>
+    <td><b>Core</b></td>
+    <td><img src="https://skillicons.dev/icons?i=java,spring,cpp,golang,scala" height="40" alt="Java, Spring, C++, Go, Scala" /></td>
+  </tr>
+  <tr>
+    <td><b>Cloud &amp; Backend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=aws,linux,docker,kubernetes,jenkins,terraform" height="40" alt="AWS, Linux, Docker, Kubernetes, Jenkins, Terraform" /></td>
+  </tr>
+  <tr>
+    <td><b>Databases</b></td>
+    <td><img src="https://skillicons.dev/icons?i=mysql,postgres,dynamodb,hibernate,cassandra" height="40" alt="MySQL, PostgreSQL, DynamoDB, Hibernate, Cassandra" /></td>
+  </tr>
+  <tr>
+    <td><b>ML &amp; MLOps</b></td>
+    <td><img src="https://skillicons.dev/icons?i=python,sklearn,pytorch,tensorflow" height="40" alt="Python, scikit-learn, PyTorch, TensorFlow" /></td>
+  </tr>
+  <tr>
+    <td><b>Tooling</b></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,obsidian,vscode,idea,anaconda,postman" height="40" alt="Git, GitHub, Obsidian, VS Code, IntelliJ IDEA, Anaconda, Postman" /></td>
+  </tr>
+</table>
+
+<p align="center"><img src="assets/divider.svg" alt="" /></p>
+
+<h3 align="center">GitHub Stats</h3>
+
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=aws,linux,docker,kubernetes,jenkins,terraform" height="48" />
-</p>
-
-<h4 align="center">Databases & Data Platforms</h4>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,dynamodb,hibernate,cassandra" height="48" />
-</p>
-
-<h4 align="center">Machine Learning & MLOps</h4>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,sklearn,pytorch,tensorflow" height="48" />
-</p>
-
-<h4 align="center">Tooling & Dev Environment</h4>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,obsidian,vscode,idea,anaconda,postman" height="48" />
-</p>
-
-<p align="center">
-━━━━━━━━━━━━━━━━━━━━
-</p>
-
-
-<h3 align="center">My GitHub Stats  <img src="https://media.giphy.com/media/3o7TKtnuHOHHUjR38Y/giphy.gif" width="18px" /></h3>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=bengj10&amp;theme=tokyonight&amp;border=0EA5E9&amp;background=0D1117&amp;stroke=38BDF8&amp;ring=38BDF8&amp;fire=F8D866&amp;currStreakLabel=F8D866" width="70%" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=bengj10&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ff6b6b&area=true&area_color=58a6ff&hide_border=true&custom_title=Contribution%20Graph" width="95%"/>
+  <img src="https://streak-stats.demolab.com/?user=bengj10&theme=tokyonight&hide_border=true&background=0B1012&stroke=60A5FA&ring=60A5FA&fire=F8D866&currStreakLabel=F8D866" width="70%" alt="GitHub streak" />
 </p>
 
 <p align="center">
-━━━━━━━━━━━━━━━━━━━━
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=bengj10&bg_color=0b1012&color=60a5fa&line=60a5fa&point=ffffff&area=true&area_color=60a5fa&hide_border=true&custom_title=Contribution%20Graph" width="95%" alt="Contribution graph" />
 </p>
+
+<p align="center"><img src="assets/divider.svg" alt="" /></p>
+
+<h3 align="center">Currently Focusing On</h3>
+
+<p align="center">
+  <img src="assets/focus-aws.svg" width="202" alt="AWS Certifications" />
+  <img src="assets/focus-fintech.svg" width="202" alt="Fintech Transition" />
+  <a href="https://github.com/BenGJ10/System-Design-Principles"><img src="assets/focus-system-design.svg" width="202" alt="System Design Principles" /></a>
+  <img src="assets/focus-agentic-ai.svg" width="202" alt="Agentic AI" />
+</p>
+
+<p align="center"><img src="assets/divider.svg" alt="" /></p>
 
 <h3 align="center">Let's Connect</h3>
 
 <p align="center">
-  <a href="https://instagram.com/bengj10">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-  <a href="https://linkedin.com/in/bengj10">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:bengj1015@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://leetcode.com/bengj10/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" />
-  </a>
-  <a href="https://kaggle.com/bengj10">
-    <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" />
-  </a>
+  <a href="https://bengregoryjohn.in"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/bengj10"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:bengj1015@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://leetcode.com/bengj10/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
+  <a href="https://kaggle.com/bengj10"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
+  <a href="https://instagram.com/bengj10"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
-
-
-<p align="center">
-━━━━━━━━━━━━━━━━━━━━
-</p>
-
-<h3 align="center">I'm Currently Focusing on</h3>
-
-<p align="center">
-  AWS Certifications <b>|</b>
-  Spring Boot Mastery
-</p>
-
-<p align="center">
-  DSA and Problem Solving <b>|</b>
-  System Design Principles
-</p>
-
-<p align="center">
-━━━━━━━━━━━━━━━━━━━━
-</p>
-
