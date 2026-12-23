@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="840" alt="Ben Gregory John, Backend Systems Engineer: AWS, Java, Spring Boot, Kubernetes, Red Hat, Linux" />
+  <img src="assets/header.svg" width="840" alt="Ben Gregory John, Backend Systems Engineer: AWS, Java, Spring Boot, Kubernetes, Terraform, Red Hat" />
 </p>
 
 <p align="center">
@@ -21,8 +21,8 @@ bridging software engineering, cloud operations and industry-level production pr
 
 <p align="center">
   <a href="https://github.com/BenGJ10/TraceLink"><img src="assets/project-tracelink.svg" width="410" alt="TraceLink: URL shortening and analytics platform on AWS EKS" /></a>
-  <a href="https://github.com/BenGJ10/Hirers"><img src="assets/project-hirers.svg" width="410" alt="Hirers: job portal backend with JWT, OAuth2 and role-based access" /></a>
-  <a href="https://github.com/BenGJ10/Incrypt"><img src="assets/project-incrypt.svg" width="410" alt="Incrypt: secure notes platform with JWT auth and audit logs" /></a>
+  <a href="https://github.com/BenGJ10/Hirers"><img src="assets/project-hirers.svg" width="410" alt="Hirers: recruitment platform that carries hiring from job post to final decision" /></a>
+  <a href="https://github.com/BenGJ10/Incrypt"><img src="assets/project-incrypt.svg" width="410" alt="Incrypt: notes platform where every create, edit and delete leaves an audit trail" /></a>
   <!-- When Agora is public, wrap this image in <a href="https://github.com/BenGJ10/Agora">...</a> -->
   <img src="assets/project-agora.svg" width="410" alt="Agora: event ticketing platform, in development" />
 </p>
